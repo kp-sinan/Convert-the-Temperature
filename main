@@ -1,0 +1,15 @@
+
+double* convertTemperature(double celsius, int* returnSize) {
+    // 1. Allocate memory for 2 doubles
+    double* ans = (double*)malloc(2 * sizeof(double));
+    
+    // 2. Store Kelvin and Fahrenheit in the array
+    ans[0] = celsius + 273.15;
+    ans[1] = celsius * 1.80 + 32.00;
+    
+    // 3. Tell the caller the size of the returned array
+    *returnSize = 2;
+    
+    // 4. Return the array pointer (this fixes your compiler error)
+    return ans;
+}
